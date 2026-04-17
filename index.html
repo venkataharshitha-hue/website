@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:black;
+    padding:15px;
+    display:flex;
+    justify-content:center;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+nav a:hover{
+    color:skyblue;
+}
+section{
+    height:100vh;
+    padding-top:80px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+}
+#home{
+    background-color: plum;
+    text-align:center;
+}
+#about{
+    background-color:plum;
+    text-align:center;
+    padding:40px;
+}
+#projects{
+    background-color:plum;
+}
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:20px;
+}
+.card{
+    background-color:white;
+    padding:20px;
+    border-radius:10px;
+    width:250px;
+}
+.card:hover{
+    transform:scale(1.05);
+}
+#certifications{
+    background-color:plum;
+}
+#contact{
+    background-color:plum;
+}
+</style>
+</head>
+<body>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+<section id="home">
+    <h1>Hi, I'm Venkata Harshitha</h1>
+    <p>Web Developer | Java Programmer</p>
+</section>
+<section id="about">
+    <h1>About Me</h1>
+    <p>I am a passionate developer who loves building websites and solving problems.</p>
+</section>
+<section id="projects">
+    <h1>Projects</h1>
+    <div class="cards">
+        <div class="card">Event Budget Tracker</div>
+        <div class="card">Portfolio Website</div>
+        <div class="card">Java CLI Tool</div>
+    </div>
+</section>
+<section id="certifications">
+    <h1>Certifications</h1>
+    <div class="cards">
+        <div class="card">Java Certification</div>
+        <div class="card">Web Development</div>
+    </div>
+</section>
+<section id="contact">
+    <h1>Contact Me</h1><br>
+    <h4>Venkata Harshitha</h4><br>
+    <h4>vvenkataharshitha@gmail.com</h4><br>
+</section>
+</body>
+</html>
